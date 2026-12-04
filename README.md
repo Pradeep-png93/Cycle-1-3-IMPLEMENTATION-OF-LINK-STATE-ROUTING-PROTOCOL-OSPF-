@@ -1,5 +1,7 @@
 # Cycle-1-3-IMPLEMENTATION-OF-LINK-STATE-ROUTING-PROTOCOL-OSPF-
 # 🧪 IMPLEMENTATION OF LINK STATE ROUTING PROTOCOL (OSPF)
+## Name: Pradeep N
+## Reg No: 212223060201
 
 ## 🎯 AIM
 To connect computers in multiple networks using Open Shortest Path First (OSPF) Routing Protocol and to verify the connectivity between computers.
